@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Default Suite" guice-stage="DEVELOPMENT">
+    <parameter name="url" value="cog.com"></parameter>
+    <parameter name="br" value="Chrome"></parameter>
+    <test thread-count="5" name="seliniumbasics">
+        <classes>
+            <class name="com.cts.selenium.t16_tesngparameters.C30_TestNGParameters">
+                <methods>
+                    <include name="test1"/>
+                    <include name="test2"/>
+                </methods>
+            </class>
+        </classes>
+    </test> <!-- seliniumbasics -->
+</suite> <!-- Default Suite -->
